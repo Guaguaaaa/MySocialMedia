@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Peter Guan</title>
+  <title>Peter Guan — AI Systems Engineer &amp; HCI Researcher</title>
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -12,79 +12,127 @@
   <link rel="shortcut icon" href="favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-title" content="Peter G" />
+  <meta name="theme-color" content="#12233d">
 
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="profile">
   <meta property="og:url" content="https://www.guaguaaaa.com/">
-  <meta property="og:title" content="Peter Guan">
-  <meta property="og:description" content="A new site is on the way.">
+  <meta property="og:title" content="Peter Guan — AI Systems Engineer &amp; HCI Researcher">
+  <meta property="og:description" content="LinkedIn, portfolio, GitHub and contact details.">
   <meta property="og:image" content="https://www.guaguaaaa.com/avatar.jpeg">
+  <meta name="twitter:card" content="summary">
 
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      box-sizing: border-box;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
-      color: #2c3e50;
-      text-align: center;
-    }
-
-    main {
-      width: 100%;
-      max-width: 400px;
-      padding: 40px 30px;
-      box-sizing: border-box;
-      background: #fff;
-      border-radius: 16px;
-      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
-    }
-
-    img {
-      width: 96px;
-      height: 96px;
-      border-radius: 50%;
-      object-fit: cover;
-    }
-
-    h1 {
-      margin: 16px 0 8px;
-      font-size: 28px;
-    }
-
-    p {
-      margin: 0 0 28px;
-      color: #6d7e8f;
-      line-height: 1.6;
-    }
-
-    a {
-      display: block;
-      padding: 14px;
-      border-radius: 10px;
-      background: #2c3e50;
-      color: #fff;
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    a:hover {
-      filter: brightness(1.15);
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<main>
-  <img src="avatar.jpeg" alt="avatar">
-  <h1>Peter Guan</h1>
-  <p>A new site is on the way.<br><span lang="zh-CN">新网站正在施工中。</span></p>
-  <a href="https://hi.guaguaaaa.com/">Connect with me &rarr;</a>
+<main class="card">
+
+  <header class="card-head">
+    <div class="identity">
+      <img class="photo" src="avatar.jpeg" alt="Peter Guan">
+      <div>
+        <h1>Peter Guan</h1>
+        <p class="headline">AI Systems Engineer&nbsp;· HCI Researcher</p>
+        <p class="location">Los Angeles, CA</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="actions">
+    <a class="btn primary" href="me.vcf" download="Peter-Guan.vcf">
+      <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
+      <span>Save Contact</span>
+    </a>
+    <button type="button" class="btn secondary" id="qr-open">
+      <i class="fa-solid fa-qrcode" aria-hidden="true"></i>
+      <span>Share via QR</span>
+    </button>
+  </div>
+
+  <nav class="contacts" aria-label="Contact">
+    <a class="row" href="https://www.linkedin.com/in/yinghao-guan" target="_blank" rel="noopener">
+      <i class="fa-brands fa-linkedin-in icon" aria-hidden="true"></i>
+      <span class="text">
+        <span class="label">LinkedIn</span>
+        <span class="value">in/yinghao-guan</span>
+      </span>
+      <i class="fa-solid fa-chevron-right arrow" aria-hidden="true"></i>
+    </a>
+    <a class="row" href="https://peterguan.com" target="_blank" rel="noopener">
+      <i class="fa-solid fa-globe icon" aria-hidden="true"></i>
+      <span class="text">
+        <span class="label">Portfolio</span>
+        <span class="value">peterguan.com</span>
+      </span>
+      <i class="fa-solid fa-chevron-right arrow" aria-hidden="true"></i>
+    </a>
+    <a class="row" href="https://github.com/Yinghao-Guan" target="_blank" rel="noopener">
+      <i class="fa-brands fa-github icon" aria-hidden="true"></i>
+      <span class="text">
+        <span class="label">GitHub</span>
+        <span class="value">Yinghao-Guan</span>
+      </span>
+      <i class="fa-solid fa-chevron-right arrow" aria-hidden="true"></i>
+    </a>
+    <a class="row" href="mailto:hi@peterguan.com">
+      <i class="fa-solid fa-envelope icon" aria-hidden="true"></i>
+      <span class="text">
+        <span class="label">Email</span>
+        <span class="value">hi@peterguan.com</span>
+      </span>
+      <i class="fa-solid fa-chevron-right arrow" aria-hidden="true"></i>
+    </a>
+    <a class="row" href="tel:+14244365525">
+      <i class="fa-solid fa-phone icon" aria-hidden="true"></i>
+      <span class="text">
+        <span class="label">Phone</span>
+        <span class="value">+1 (424) 436-5525</span>
+      </span>
+      <i class="fa-solid fa-chevron-right arrow" aria-hidden="true"></i>
+    </a>
+  </nav>
+
+  <section class="current">
+    <h2>Currently</h2>
+    <ul>
+      <li>
+        <strong>Lead Developer, Veru</strong>
+        <span>AI citation auditing for academic writing</span>
+      </li>
+      <li>
+        <strong>HCI Researcher</strong>
+        <span>Trust in explainable AI · UCLA collaboration</span>
+      </li>
+      <li>
+        <strong>Computer Science, Santa Monica College</strong>
+        <span>Previously at the University of Edinburgh</span>
+      </li>
+    </ul>
+  </section>
+
 </main>
+
+<dialog id="qr-dialog" aria-labelledby="qr-title">
+  <h2 id="qr-title">Peter Guan</h2>
+  <img src="qr.svg" alt="QR code for www.guaguaaaa.com">
+  <p>Scan to open this card</p>
+  <form method="dialog">
+    <button class="btn secondary">Close</button>
+  </form>
+</dialog>
+
+<script>
+  const dialog = document.getElementById('qr-dialog');
+  document.getElementById('qr-open').addEventListener('click', () => dialog.showModal());
+  // Close when clicking outside the dialog
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+</script>
 
 </body>
 </html>
